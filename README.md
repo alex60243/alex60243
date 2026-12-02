@@ -17,6 +17,5 @@ Cybersecurity-focused IT professional with a background in systems administratio
 **DevOps & Tools:** Docker, Git, virtualization  
 **Scripting & Dev:** Python, Bash, JavaScript, TypeScript, HTML/CSS, SQL (MariaDB/PostgreSQL), Discord bot development
 
-## GitHub Stats
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alex60243&theme=transparent)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alex60243&theme=transparent)
+## Contributions
+![Contribution graph](https://ghchart.rshah.org/409ba5/alex60243)
