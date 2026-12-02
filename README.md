@@ -18,5 +18,5 @@ Cybersecurity-focused IT professional with a background in systems administratio
 **Scripting & Dev:** Python, Bash, JavaScript, TypeScript, HTML/CSS, SQL (MariaDB/PostgreSQL), Discord bot development
 
 ## GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=alex60243&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alex60243&layout=compact&theme=transparent&hide_border=true)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alex60243&theme=transparent)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alex60243&theme=transparent)
