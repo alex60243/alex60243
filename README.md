@@ -17,5 +17,3 @@ Cybersecurity-focused IT professional with a background in systems administratio
 **DevOps & Tools:** Docker, Git, virtualization  
 **Scripting & Dev:** Python, Bash, JavaScript, TypeScript, HTML/CSS, SQL (MariaDB/PostgreSQL), Discord bot development
 
-## Contributions
-![Contribution graph](./assets/contribution-graph.svg)
