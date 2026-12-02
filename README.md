@@ -18,4 +18,4 @@ Cybersecurity-focused IT professional with a background in systems administratio
 **Scripting & Dev:** Python, Bash, JavaScript, TypeScript, HTML/CSS, SQL (MariaDB/PostgreSQL), Discord bot development
 
 ## Contributions
-![Contribution graph](https://ghchart.rshah.org/409ba5/alex60243)
+![Contribution graph](./assets/contribution-graph.svg)
